@@ -6,8 +6,7 @@ def main() -> None:
     # ==========================================================
     # Part 2 — Create 3 student objects with initial grades
     # ==========================================================
-    # I'm choosing realistic-looking grades. You can swap these out.
-
+    
     s1 = Student(name="Tom Lappas", email="tom@school.com", grades=[88, 92, 79])
     s2 = Student(name="Mia Chen", email="mia.chen@school.com", grades=[95, 91, 84])
     s3 = Student(name="Jordan Smith", email="jordan_smith@school.com", grades=[73, 85, 90])
@@ -98,7 +97,7 @@ def main() -> None:
         print(f"Total grades now: {len(s.grades)}")
 
     # ==========================================================
-    # Part 6 — Bonus (Optional)
+    # Part 6 — Bonus
     # ==========================================================
     print("\n=== Part 6 (Bonus): Email validation + count grades above 90 ===")
 
